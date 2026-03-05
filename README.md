@@ -47,8 +47,11 @@ Backend
 ## Running the Project
 
 ### Start Backend
+
 cd backend
+
 npm install
+
 npm start
 
 Backend runs on:
@@ -58,7 +61,9 @@ http://localhost:3000
 ---
 
 ### Start Frontendcd frontend
+
 npm install
+
 npm run dev
 
 
