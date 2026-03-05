@@ -23,10 +23,12 @@ Frontend communicates with backend through REST API requests.
 ---
 
 ## Project Structure
+```
 full-stack-starter
 ├── frontend # Next.js application
 ├── backend # Express.js API server
 └── README.md
+```
 
 ---
 
@@ -60,10 +62,7 @@ npm install
 npm run dev
 
 
-Frontend runs on:
-
-
-http://localhost:3001
+Frontend runs on: http://localhost:3001
 
 
 ---
@@ -78,7 +77,7 @@ Response:
 
 
 {
-"status": "Server running"
+    "status": "Server running"
 }
 
 
